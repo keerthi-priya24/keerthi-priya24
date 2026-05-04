@@ -21,7 +21,7 @@ Passionate and results-driven Software Engineer with 6+ years of experience in t
 * **Databases:** SQL Server, Cassandra
 * **Security:** OAuth 2.0
 * **Tools:** JIRA, Confluence, CA Workload Automation, Shell Scripting
-
+* **AI & Generative AI:** Agentic RAG, Autonomous Reasoning, System Design for AI Agents, LLM Integration, Tool-Calling Workflows.
 ---
 
 ### 💼 Professional Experience
